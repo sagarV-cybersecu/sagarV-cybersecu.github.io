@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sagar | Cybersecurity Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: monospace;
+    background-color: #0a0a0a;
+    color: #00ff9f;
+}
+
+/* Sidebar */
+.sidebar {
+    position: fixed;
+    width: 220px;
+    height: 100%;
+    background: #111;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    color: #00ff9f;
+}
+
+.sidebar button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    background: black;
+    border: 1px solid #00ff9f;
+    color: #00ff9f;
+    cursor: pointer;
+}
+
+.sidebar button:hover {
+    background: #00ff9f;
+    color: black;
+}
+
+/* Content */
+.content {
+    margin-left: 240px;
+    padding: 30px;
+}
+
+/* Hidden sections */
+.section {
+    display: none;
+}
+
+.active {
+    display: block;
+}
+
+/* Cards */
+.card {
+    border: 1px solid #00ff9f;
+    padding: 15px;
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+.card:hover {
+    background: #001a14;
+}
+</style>
+
+<script>
+function showSection(id) {
+    let sections = document.querySelectorAll('.section');
+    sections.forEach(sec => sec.classList.remove('active'));
+
+    document.getElementById(id).classList.add('active');
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>🧠 Sagar</h2>
+    <button onclick="showSection('about')">About</button>
+    <button onclick="showSection('projects')">Projects</button>
+    <button onclick="showSection('skills')">Skills</button>
+    <button onclick="showSection('experience')">Experience</button>
+    <button onclick="showSection('contact')">Contact</button>
+</div>
+
+<div class="content">
+
+<!-- ABOUT -->
+<div id="about" class="section active">
+<h1>About Me</h1>
+<p>
+Cybersecurity Analyst specializing in Active Directory exploitation, penetration testing, and web application security.
+</p>
+
+<p>
+Performed real-world attack simulations including NTLM Relay, Kerberos abuse, RBCD, and achieved Domain Administrator access.
+</p>
+</div>
+
+<!-- PROJECTS -->
+<div id="projects" class="section">
+<h1>Projects</h1>
+
+<div class="card" onclick="showSection('project1')">
+🔴 Active Directory Penetration Test
+</div>
+
+<div class="card" onclick="showSection('project2')">
+🌐 Web Application Penetration Test
+</div>
+</div>
+
+<!-- PROJECT 1 -->
+<div id="project1" class="section">
+<h1>Active Directory Pentest</h1>
+
+<p><b>Attack Chain:</b></p>
+<ul>
+<li>NTLM Relay</li>
+<li>RBCD Abuse</li>
+<li>Kerberoasting</li>
+<li>gMSA Extraction</li>
+<li>Domain Compromise</li>
+</ul>
+
+<p><b>Tools:</b></p>
+<ul>
+<li>Impacket</li>
+<li>Evil-WinRM</li>
+<li>BloodHound</li>
+<li>Nmap</li>
+</ul>
+
+<button onclick="showSection('projects')">⬅ Back</button>
+</div>
+
+<!-- PROJECT 2 -->
+<div id="project2" class="section">
+<h1>Web App Pentest</h1>
+
+<p><b>Testing:</b></p>
+<ul>
+<li>Authentication Testing</li>
+<li>Input Validation</li>
+<li>Security Headers</li>
+</ul>
+
+<p><b>Tools:</b></p>
+<ul>
+<li>Burp Suite</li>
+<li>Nmap</li>
+</ul>
+
+<button onclick="showSection('projects')">⬅ Back</button>
+</div>
+
+<!-- SKILLS -->
+<div id="skills" class="section">
+<h1>Skills</h1>
+
+<p><b>Active Directory Exploitation</b><br>
+Used NTLM relay, Kerberos attacks, and RBCD in lab environment.</p>
+
+<p><b>Web Application Security</b><br>
+Performed OWASP-based testing using Burp Suite.</p>
+
+<p><b>Privilege Escalation</b><br>
+Escalated privileges to Domain Admin via multi-stage attacks.</p>
+
+</div>
+
+<!-- EXPERIENCE -->
+<div id="experience" class="section">
+<h1>Experience</h1>
+
+<p><b>Cybersecurity Analyst – Training</b><br>
+Performed advanced penetration testing and attack simulations.</p>
+
+<p><b>Previous Experience</b><br>
+Team leadership and analytical decision-making.</p>
+
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="section">
+<h1>Contact</h1>
+
+<p>Email: sagar.cybersecu@gmail.com</p>
+<p>GitHub: github.com/sagarV-cybersecu</p>
+<p>TryHackMe: tryhackme.com/p/RoguePanda</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
